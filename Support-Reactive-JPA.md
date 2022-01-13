@@ -1,4 +1,3 @@
-# Support Reactive JPA
 Please refer to [#24 issue](https://github.com/line/kotlin-jdsl/issues/24)
 ## Background
 
@@ -72,7 +71,6 @@ Commonly used code is extracted into common modules, separating modules for sele
 ![](https://github.com/line/kotlin-jdsl/raw/main/document/image/reactive2.png)
 
 --- korean
-# Support Reactive JPA
 [#24 이슈](https://github.com/line/kotlin-jdsl/issues/24)를 참고해주세요
 ## Background
 
