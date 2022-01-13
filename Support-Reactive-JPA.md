@@ -62,7 +62,7 @@ Each JPA implementation can implement only core or both core and reactive-core.
 
 ### Common Module
 
-You can have code that is used in both core and reactive-core.
+We can have code that is used in both core and reactive-core.
 
 An example is CriteriaQuery.
 
