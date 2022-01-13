@@ -42,7 +42,10 @@ So, if there is no clarity about the common interface, it may be efficient to su
 Kotlin JDSL decided to write its own Reactive interface with Hibnerate Reactive interface.
 
 The reason is that among the current JPA implementations, Hibernate's usage rate is overwhelmingly high, and we do not have any disagreement with the interface defined by Hibernate.
+
 [Google Trend](https://trends.google.co.kr/trends/explore?q=%2Fm%2F04t80p,%2Fm%2F02z3ltc,%2Fm%2F028c0tr)
+
+![](https://github.com/line/kotlin-jdsl/raw/main/document/image/reactive3.png)
 
 ### core and reactive-core
 
